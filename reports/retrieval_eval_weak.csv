@@ -1,0 +1,25 @@
+sector,query_type,query,method,precision_at_8,mrr_like
+Finance,exact,finance sector ransomware banking breach credit card,bm25,1.0,1.0
+Finance,exact,finance sector ransomware banking breach credit card,dense,0.5,1.0
+Finance,exact,finance sector ransomware banking breach credit card,hybrid,0.875,1.0
+Finance,semantic,attacks against payment institutions and insurers,bm25,0.875,1.0
+Finance,semantic,attacks against payment institutions and insurers,dense,0.75,1.0
+Finance,semantic,attacks against payment institutions and insurers,hybrid,1.0,1.0
+Healthcare,exact,healthcare hospital ransomware patient data breach,bm25,1.0,1.0
+Healthcare,exact,healthcare hospital ransomware patient data breach,dense,1.0,1.0
+Healthcare,exact,healthcare hospital ransomware patient data breach,hybrid,1.0,1.0
+Healthcare,semantic,cyber incidents targeting medical providers and clinics,bm25,0.5,1.0
+Healthcare,semantic,cyber incidents targeting medical providers and clinics,dense,1.0,1.0
+Healthcare,semantic,cyber incidents targeting medical providers and clinics,hybrid,0.75,1.0
+Information,exact,information sector data breach cloud saas cyber attack,bm25,1.0,1.0
+Information,exact,information sector data breach cloud saas cyber attack,dense,1.0,1.0
+Information,exact,information sector data breach cloud saas cyber attack,hybrid,1.0,1.0
+Information,semantic,threats affecting technology and software service firms,bm25,1.0,1.0
+Information,semantic,threats affecting technology and software service firms,dense,1.0,1.0
+Information,semantic,threats affecting technology and software service firms,hybrid,1.0,1.0
+Manufacturing,exact,manufacturing sector industrial ransomware supply chain attack,bm25,1.0,1.0
+Manufacturing,exact,manufacturing sector industrial ransomware supply chain attack,dense,1.0,1.0
+Manufacturing,exact,manufacturing sector industrial ransomware supply chain attack,hybrid,1.0,1.0
+Manufacturing,semantic,threat activity targeting factories and industrial operations,bm25,0.875,1.0
+Manufacturing,semantic,threat activity targeting factories and industrial operations,dense,0.875,1.0
+Manufacturing,semantic,threat activity targeting factories and industrial operations,hybrid,0.875,0.5
